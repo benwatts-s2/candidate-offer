@@ -8,3 +8,4 @@ supabase/functions/_shared/vendor
 supabase/.temp
 *.log
 .DS_Store
+eval/samples/

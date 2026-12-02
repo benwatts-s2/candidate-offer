@@ -18,7 +18,7 @@ const BLURB: Record<ScenarioKey, string> = {
 };
 
 export function Scenarios() {
-  const { analysis: a, setState, state, backend, track, data } = useCandidate();
+  const { analysis: a, setState, backend, track, data } = useCandidate();
   const { data: ex } = useExplanations();
   const [view, setView] = useState<'full' | 'leave'>('full');
 

@@ -1,0 +1,27 @@
+name: CI
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Lint
+        run: npm run lint
+      - name: Typecheck
+        run: npm run typecheck
+      - name: Engine and schema tests (fixtures, 100% function coverage)
+        run: npm run test:coverage
+      - name: Database RLS tests (local Postgres)
+        run: npm run test:db
+      - name: Edge functions typecheck (Deno)
+        run: npm run functions:check
+      - name: Build web app
+        run: npm run build
