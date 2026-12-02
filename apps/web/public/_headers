@@ -1,0 +1,15 @@
+# Security headers for static hosting (Netlify / Cloudflare Pages format).
+# Spec 11.2: no-referrer and noindex on candidate and company pages, strict CSP.
+/*
+  Referrer-Policy: no-referrer
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(self), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
+
+/c/*
+  X-Robots-Tag: noindex, nofollow
+/company/*
+  X-Robots-Tag: noindex, nofollow
+/demo/*
+  X-Robots-Tag: noindex, nofollow
