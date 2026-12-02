@@ -1,0 +1,102 @@
+{
+  "as_of": "2026-12-02",
+  "review_status": "draft — requires human review before launch",
+  "not_tax_advice": "This is general information, not tax advice.",
+  "flags": {
+    "short_exercise_window": {
+      "title": "Short exercise window",
+      "why": "If you leave, you'd have a short time to pay to keep your vested options. That can mean finding a lot of cash quickly, or losing options you've earned. Some companies extend this window; it's fair to ask.",
+      "glossary": "exercise_window"
+    },
+    "exercise_window_assumed": {
+      "title": "Exercise window not stated",
+      "why": "We couldn't find how long you'd have to exercise after leaving, so we've assumed the common 90 days. Check your option plan or ask the company.",
+      "glossary": "exercise_window"
+    },
+    "extended_exercise_window": {
+      "title": "Extended exercise window",
+      "why": "You'd have a year or more to exercise vested options after leaving. That takes away most of the pressure to find cash quickly. This is a positive.",
+      "glossary": "exercise_window"
+    },
+    "dollar_basis_unknown": {
+      "title": "Equity stated in dollars",
+      "why": "Your equity is described as a dollar amount, but the letter doesn't say which share price was used to turn that into a number of shares. We've used the investors' price, which gives the smaller share count. Ask which price they used.",
+      "glossary": "preferred_price"
+    },
+    "iso_100k_limit": {
+      "title": "ISO $100k limit may apply",
+      "why": "Only $100,000 of options (by fair value at grant) can become exercisable as ISOs in any year. Part of a grant this size may be treated as NSOs, which are taxed differently.",
+      "glossary": "iso_100k"
+    },
+    "amt_exposure": {
+      "title": "ISOs and AMT",
+      "why": "Exercising ISOs doesn't trigger ordinary income tax, but the gain on paper can count toward the alternative minimum tax. With a big spread, you could owe tax before you can sell anything. Talk to a tax adviser before exercising.",
+      "glossary": "amt"
+    },
+    "election_83b": {
+      "title": "Early exercise and 83(b)",
+      "why": "You can buy options before they vest. If you do, you have 30 days to file an 83(b) election with the IRS. The deadline is strict. Early exercise can save tax but means paying cash for shares that could become worthless.",
+      "glossary": "83b"
+    },
+    "qsbs": {
+      "title": "Possible QSBS tax benefit",
+      "why": "Gains on qualifying start-up shares held long enough may be partly or fully free of federal tax. It depends on the company and on when you exercise. Ask a tax adviser.",
+      "glossary": "qsbs"
+    },
+    "strike_vs_prices": {
+      "title": "Why your strike is lower than the headline price",
+      "why": "Your strike price is set at the 409A fair value of ordinary shares, which is usually well below the price investors paid. That's normal. It means the headline paper value overstates what your shares are worth today.",
+      "glossary": "409a"
+    },
+    "missing_share_count": {
+      "title": "No share count",
+      "why": "We can't value equity without knowing how many shares or options you'd get. Ask the company for the exact number.",
+      "glossary": "fully_diluted_shares"
+    },
+    "missing_fd": {
+      "title": "No fully diluted share count",
+      "why": "Without the company's total fully diluted share count you can't know what percentage you'd own, so you can't value this grant. Ask for it. It's a normal question.",
+      "glossary": "fully_diluted_shares"
+    },
+    "fd_estimated": {
+      "title": "Share count is your estimate",
+      "why": "You've entered an estimate of the fully diluted share count, so every equity number here is an estimate too. Ask the company for the real figure.",
+      "glossary": "fully_diluted_shares"
+    },
+    "no_acceleration": {
+      "title": "No acceleration mentioned",
+      "why": "We didn't see any acceleration terms. If the company is acquired, your unvested equity would carry on vesting on the normal schedule, if the buyer keeps you. This is common, but worth asking about.",
+      "glossary": "acceleration"
+    },
+    "large_pref_stack": {
+      "title": "Large preference stack",
+      "why": "Investors are owed a lot before you get paid. In a modest sale, most or all of the money could go to investors first.",
+      "glossary": "preference_stack"
+    },
+    "equity_type_unknown": {
+      "title": "Equity type unclear",
+      "why": "We couldn't tell whether this is ISOs, NSOs or RSUs. That changes the tax and what it costs to keep your equity if you leave. We've used the more cautious assumption. Ask the company.",
+      "glossary": "nso"
+    },
+    "vesting_assumed": {
+      "title": "Vesting schedule assumed",
+      "why": "We couldn't find the full vesting schedule, so we've assumed four years with a one-year cliff, the most common US schedule.",
+      "glossary": "vesting"
+    },
+    "rsu_illiquid": {
+      "title": "Private-company RSUs",
+      "why": "RSUs at a private company usually can't be sold until there's a sale or IPO, so you keep them if you leave but can't turn them into cash until then.",
+      "glossary": "rsu"
+    },
+    "strike_unknown": {
+      "title": "Strike price not stated",
+      "why": "We couldn't find your strike price, so we can't work out what it would cost to exercise. Ask the company.",
+      "glossary": "strike_price"
+    },
+    "pref_stack_estimated": {
+      "title": "Amount raised is estimated",
+      "why": "We don't know how much the company has raised, so we've estimated what investors are owed in a cautious way. Ask how much the company has raised in total.",
+      "glossary": "preference_stack"
+    }
+  }
+}

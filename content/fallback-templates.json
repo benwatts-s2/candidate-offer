@@ -1,0 +1,131 @@
+{
+  "as_of": "2026-12-02",
+  "review_status": "draft — requires human review before launch",
+  "note": "Hand-written fallbacks used when generated text fails validation. Every string must pass the placeholder validator (no digits, only known keys). The first variant whose `requires` keys all exist is used.",
+  "explanations": {
+    "offer_summary": [
+      {
+        "requires": ["year1_cash", "ownership_now", "expected_pv"],
+        "text": "This offer pays {{year1_cash}} in cash in your first year. You'd also own about {{ownership_now}} of the company today. Across our scenarios, that equity has an expected value of about {{expected_pv}} in today's money if you stay until it fully vests. That figure rests on assumptions you can change, and it isn't a forecast."
+      },
+      {
+        "requires": ["year1_cash", "ownership_now"],
+        "text": "This offer pays {{year1_cash}} in cash in your first year, and you'd own about {{ownership_now}} of the company today. We need a little more information about the company to estimate what that equity could be worth."
+      },
+      {
+        "requires": ["year1_cash"],
+        "text": "This offer pays {{year1_cash}} in cash in your first year. We can't value the equity yet because some details are missing. The list of things to find out shows what to ask for."
+      }
+    ],
+    "scenario_bear": [
+      {
+        "requires": ["bear_exit_value", "pref_stack_exit", "bear_net_after_tax"],
+        "text": "In the bear case the company sells for {{bear_exit_value}}, which is less than the {{pref_stack_exit}} investors would be owed by then. Investors are paid back first, so you'd receive about {{bear_net_after_tax}} after tax. Many start-ups end up here, so treat this as a realistic outcome rather than a worst case."
+      }
+    ],
+    "scenario_base": [
+      {
+        "requires": ["base_exit_value", "base_exit_multiple", "base_years", "base_net_after_tax", "base_present_value"],
+        "text": "In the base case the company sells for {{base_exit_value}}, about {{base_exit_multiple}} today's valuation, in {{base_years}}. You'd receive about {{base_net_after_tax}} after paying to exercise and a rough tax estimate. Because that money arrives years from now, it's worth about {{base_present_value}} in today's terms."
+      }
+    ],
+    "scenario_bull": [
+      {
+        "requires": ["bull_exit_value", "bull_exit_multiple", "bull_years", "bull_net_after_tax", "bull_present_value"],
+        "text": "In the bull case the company sells for {{bull_exit_value}}, about {{bull_exit_multiple}} today's valuation, in {{bull_years}}. You'd receive about {{bull_net_after_tax}} after exercise cost and rough tax, worth about {{bull_present_value}} today. Few start-ups reach an outcome like this, which is why we give it a low probability."
+      }
+    ],
+    "leave_early": [
+      {
+        "requires": ["leave_month", "leave_vested_shares", "leave_cash_needed", "leave_deadline_days"],
+        "text": "If you leave after {{leave_month}}, you'd have {{leave_vested_shares}} vested options. To keep them you'd need about {{leave_cash_needed}}, covering the strike price and any tax due, within {{leave_deadline_days}}. If you don't pay in time, you lose them. Unvested options go back to the company."
+      },
+      {
+        "requires": ["leave_month", "leave_vested_shares"],
+        "text": "If you leave after {{leave_month}}, you'd keep {{leave_vested_shares}} vested shares. Unvested shares go back to the company. At a private company you usually can't sell vested shares until there's a sale or IPO."
+      }
+    ],
+    "comparison_takeaway": [
+      {
+        "requires": ["comparison_label", "comparison_gap", "breakeven_exit_value", "breakeven_exit_multiple", "breakeven_years"],
+        "text": "Compared with {{comparison_label}}, this offer pays about {{comparison_gap}} less over the first years in today's money. For your equity to make up the difference, the company would need to sell for about {{breakeven_exit_value}}, roughly {{breakeven_exit_multiple}} today's valuation, in {{breakeven_years}}."
+      },
+      {
+        "requires": ["comparison_label", "comparison_cash_advantage"],
+        "text": "Compared with {{comparison_label}}, this offer's cash alone matches or beats it, by about {{comparison_cash_advantage}} in today's money. Any value from the equity is on top of that."
+      },
+      {
+        "requires": ["comparison_label", "comparison_gap"],
+        "text": "Compared with {{comparison_label}}, this offer pays about {{comparison_gap}} less over the first years in today's money. We need more company details to work out the exit value that would close that gap."
+      }
+    ]
+  },
+  "negotiation": {
+    "missing_fd": {
+      "question": { "text": "What is the company's current fully diluted share count?", "why": "Without it you can't work out what percentage of the company your grant represents." }
+    },
+    "missing_share_count": {
+      "question": { "text": "Exactly how many shares or options would I be granted?", "why": "The number of shares is what everything else is calculated from." }
+    },
+    "missing_strike": {
+      "question": { "text": "What will the strike price of my options be?", "why": "The strike price is what you'd pay to buy each share, so it sets the cost of keeping your options." }
+    },
+    "missing_409a": {
+      "question": { "text": "What is the latest 409A valuation per share, and when was it done?", "why": "It tells you what your options are worth today and what tax you might owe when you exercise." }
+    },
+    "missing_pref_stack": {
+      "question": { "text": "How much has the company raised in total, and are all the preferences standard non-participating terms?", "why": "Investors are paid back before employees in a sale, so this decides how much is left for you." }
+    },
+    "missing_exercise_window": {
+      "question": { "text": "How long would I have to exercise vested options if I leave?", "why": "A short window can force you to find cash quickly or lose options you've earned." }
+    },
+    "missing_vesting": {
+      "question": { "text": "What is the full vesting schedule, including any cliff?", "why": "It decides how much equity you'd keep if you left early." }
+    },
+    "dollar_basis_unknown": {
+      "question": { "text": "Which share price did you use to convert my equity to a share count?", "why": "Converting at the investors' price gives fewer shares than converting at the 409A price, so the same dollar figure can mean very different grants." }
+    },
+    "dollar_conversion_preferred": {
+      "question": { "text": "Could you confirm the exact number of shares or options behind the dollar figure in my offer?", "why": "The dollar figure uses the investors' price, which overstates what the grant is worth today." }
+    },
+    "short_exercise_window": {
+      "question": { "text": "Does the company offer an extended post-termination exercise window?", "why": "Many start-ups now offer several years instead of the standard short window." },
+      "negotiate": { "text": "Ask for an extended exercise window after leaving.", "rationale": "It costs the company little and protects you from having to find a large amount of cash quickly if you leave." }
+    },
+    "large_leave_cost": {
+      "question": { "text": "Is early exercise available, and is there any help with exercise costs if I leave?", "why": "Keeping your options if you leave could cost a meaningful share of your salary." },
+      "negotiate": { "text": "Ask for early exercise or an extended exercise window.", "rationale": "Either reduces the cash you'd need to keep your equity if you left." }
+    },
+    "large_pref_stack": {
+      "question": { "text": "What are the liquidation preferences across all rounds, and are any participating or above a standard multiple?", "why": "A large preference stack means investors are paid a lot before employees in a sale." }
+    },
+    "base_below_market": {
+      "negotiate": { "text": "Ask whether there is room to increase the base salary.", "rationale": "Your base is below the middle of the market range for similar roles we have data for." }
+    },
+    "equity_below_market": {
+      "negotiate": { "text": "Ask whether the equity grant can be increased.", "rationale": "Your ownership is below the middle of what we've seen for similar roles at similar companies." }
+    },
+    "no_acceleration": {
+      "question": { "text": "Is there any acceleration of vesting if the company is acquired?", "why": "Without it, your unvested equity depends on the buyer keeping you on." }
+    },
+    "early_exercise": {
+      "question": { "text": "Does the plan allow early exercise of unvested options?", "why": "Early exercise can lower tax and start holding-period clocks, though it carries risk." }
+    },
+    "refresh_policy": {
+      "question": { "text": "How does the company approach refresher grants and future equity reviews?", "why": "Your ownership shrinks with each funding round, so future grants matter." }
+    },
+    "big_gap_vs_comparison": {
+      "negotiate": { "text": "Share that you're weighing a higher cash offer and ask whether cash or equity can move.", "rationale": "The other offer pays noticeably more cash, so your equity carries more of the weight here." }
+    }
+  },
+  "message_to_recruiter": [
+    {
+      "requires": ["company_name"],
+      "text": "Hi, thanks for sending through the offer from {{company_name}}. Before I make a decision I'd like to understand a few things. Could you help me get answers to the following?"
+    },
+    {
+      "requires": [],
+      "text": "Hi, thanks for sending through the offer. Before I make a decision I'd like to understand a few things. Could you help me get answers to the following?"
+    }
+  ]
+}

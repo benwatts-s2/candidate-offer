@@ -1,0 +1,169 @@
+{
+  "as_of": "2026-12-02",
+  "review_status": "draft — requires human review before launch",
+  "disclaimer": "General information, not tax, legal or financial advice. Rules change; check with a qualified adviser before acting.",
+  "entries": [
+    {
+      "id": "strike_price",
+      "term": "Strike price",
+      "plain": "The price you'd pay to buy each share",
+      "body": "If you have stock options, the strike price (also called the exercise price) is what you pay per share to turn an option into a real share. It is fixed when the options are granted, usually at the company's 409A fair-market value at that time. You only make money on an option if the shares end up worth more than the strike price."
+    },
+    {
+      "id": "409a",
+      "term": "409A valuation",
+      "plain": "An independent estimate of what one ordinary share is worth today",
+      "body": "US start-ups pay an independent firm to value their common stock, usually once a year or after a funding round. The result is the 409A price. It is normally well below the price investors paid (the preferred price), because ordinary shares come last in line when the company is sold and cannot easily be sold before then."
+    },
+    {
+      "id": "preferred_price",
+      "term": "Preferred price",
+      "plain": "The price investors paid per share in the last funding round",
+      "body": "Investors buy preferred shares, which come with protections such as getting their money back first in a sale. Companies often quote the value of your equity at this price because it is the biggest number. Your options are ordinary (common) shares, so their fair value today is lower."
+    },
+    {
+      "id": "fully_diluted_shares",
+      "term": "Fully diluted shares",
+      "plain": "Every share that exists or could exist, including the option pool",
+      "body": "To know what percentage of the company you would own, divide your shares by the fully diluted share count. Without this number you cannot value a grant of options: 20,000 options could be a lot or very little. It is reasonable to ask the company for it."
+    },
+    {
+      "id": "dilution",
+      "term": "Dilution",
+      "plain": "Your percentage shrinking as the company issues new shares",
+      "body": "When a start-up raises money it creates new shares for the new investors, and often tops up the employee option pool. You keep the same number of shares, but they become a smaller slice of a (hopefully) more valuable company. Our model assumes future rounds happen before any exit."
+    },
+    {
+      "id": "liquidation_preference",
+      "term": "Liquidation preference",
+      "plain": "Investors get their money back first when the company is sold",
+      "body": "Most US venture investors have a 1× non-participating preference: in a sale they choose either to take back what they invested, or to convert to ordinary shares and take their percentage, whichever is more. Ordinary shareholders, including employees, are paid from what is left."
+    },
+    {
+      "id": "preference_stack",
+      "term": "Preference stack",
+      "plain": "The total amount investors are owed before you get anything",
+      "body": "Add up every investor's liquidation preference and you get the preference stack. It grows with every funding round. If the company sells for less than the stack, ordinary shareholders can receive nothing, even if the sale price sounds large."
+    },
+    {
+      "id": "waterfall",
+      "term": "Waterfall",
+      "plain": "The order in which sale proceeds are paid out",
+      "body": "A waterfall shows who gets paid what, in which order, when a company is sold. We use a simplified version: all investors are treated as one group with a 1× non-participating preference. Real waterfalls can be more complicated, for example with different terms for each round."
+    },
+    {
+      "id": "iso",
+      "term": "ISO (incentive stock option)",
+      "plain": "A type of employee option with possible US tax advantages",
+      "body": "ISOs are only for employees. You don't pay ordinary income tax when you exercise them, but the gain at exercise can count toward the alternative minimum tax (AMT). If you hold the shares long enough before selling, the gain can be taxed as a long-term capital gain. Options that exceed the $100,000 annual limit, or that you exercise more than three months after leaving, are treated as NSOs."
+    },
+    {
+      "id": "nso",
+      "term": "NSO (non-qualified stock option)",
+      "plain": "A standard stock option, taxed as income when you exercise",
+      "body": "When you exercise an NSO, the difference between the fair value of the shares and your strike price is usually taxed as ordinary income straight away, even though you can't sell the shares yet. That tax bill is part of the cost of keeping your options if you leave."
+    },
+    {
+      "id": "rsu",
+      "term": "RSU (restricted stock unit)",
+      "plain": "A promise of shares that you don't pay to buy",
+      "body": "RSUs turn into shares as they vest, with no strike price. At a public company they are close to cash. At a private company they are often \"double-trigger\": they only fully vest when you've served the time and there is a sale or IPO, so you usually can't sell them, and usually don't owe tax on them, until then."
+    },
+    {
+      "id": "amt",
+      "term": "AMT (alternative minimum tax)",
+      "plain": "A parallel US tax calculation that can be triggered by exercising ISOs",
+      "body": "When you exercise ISOs, the spread between the fair value and your strike can be added to your income for AMT purposes. If it is large, you may owe tax in the year you exercise even though you haven't sold anything. Some of it may be recoverable in later years. Get advice from a tax professional before exercising ISOs with a large spread."
+    },
+    {
+      "id": "iso_100k",
+      "term": "ISO $100,000 limit",
+      "plain": "Only $100,000 of options can become ISOs each year",
+      "body": "If the fair value at grant of the ISOs that first become exercisable in any one year is more than $100,000, the excess is treated as NSOs. Large grants are often partly ISO and partly NSO for this reason."
+    },
+    {
+      "id": "83b",
+      "term": "83(b) election",
+      "plain": "A form you can file to be taxed now rather than later",
+      "body": "If you early-exercise unvested options or receive restricted stock, you can file an 83(b) election with the IRS within 30 days. You are then taxed on today's value (often little or nothing) instead of the value when the shares vest. The 30-day deadline is strict and cannot be extended. The risk is paying for shares you may later forfeit or that become worthless."
+    },
+    {
+      "id": "qsbs",
+      "term": "QSBS (qualified small business stock)",
+      "plain": "A US rule that can make some start-up gains tax-free",
+      "body": "Under Section 1202, gains on shares in a qualifying small US company, held for long enough, may be partly or fully exempt from federal tax. Whether it applies depends on the company, when you acquired the shares (exercising options starts the clock; holding options does not) and other conditions. Ask a tax adviser."
+    },
+    {
+      "id": "exercise_window",
+      "term": "Exercise window",
+      "plain": "How long you have to buy your vested options after you leave",
+      "body": "Most US plans give you 90 days after leaving to exercise vested options. If you don't pay the strike price (and any tax) in time, you lose them. Some companies offer extended windows of several years, which removes the pressure to find cash quickly."
+    },
+    {
+      "id": "vesting",
+      "term": "Vesting",
+      "plain": "Earning your equity over time",
+      "body": "You don't own all your equity on day one. A typical schedule vests over four years, with a portion vesting each month or quarter after the cliff. If you leave, you keep what has vested (subject to the exercise window for options) and lose the rest."
+    },
+    {
+      "id": "cliff",
+      "term": "Cliff",
+      "plain": "A minimum time before anything vests",
+      "body": "With a one-year cliff, nothing vests until your first anniversary, then a year's worth vests at once. If you leave before the cliff, you leave with no equity."
+    },
+    {
+      "id": "acceleration",
+      "term": "Acceleration",
+      "plain": "Vesting sooner if the company is sold",
+      "body": "Single-trigger acceleration vests some or all of your equity when the company is acquired. Double-trigger acceleration needs two events: the acquisition and you losing your job (or your role changing a lot) soon after. Many offers have neither. It is a fair thing to ask about."
+    },
+    {
+      "id": "early_exercise",
+      "term": "Early exercise",
+      "plain": "Buying your options before they vest",
+      "body": "Some companies let you exercise options before they vest. Combined with an 83(b) election, this can start the clock for long-term capital gains and QSBS while the strike price is low. You are paying cash for shares that could become worthless, and the company can buy back unvested shares if you leave."
+    },
+    {
+      "id": "option_pool",
+      "term": "Option pool",
+      "plain": "Shares set aside for employee equity",
+      "body": "Companies reserve a pool of shares for future hires. Investors often require the pool to be enlarged before each funding round, which dilutes existing shareholders, including you."
+    },
+    {
+      "id": "post_money",
+      "term": "Post-money valuation",
+      "plain": "What investors valued the company at, including their new money",
+      "body": "The post-money valuation is the company's value right after a funding round. It is a price for preferred shares with special protections, so it overstates what the ordinary shares are worth."
+    },
+    {
+      "id": "present_value",
+      "term": "Present value",
+      "plain": "What future money is worth to you today",
+      "body": "Money you might get in six years is worth less than money you get next year, partly because of the risk and partly because you could invest it in the meantime. We discount future amounts by a yearly rate (12% unless you change it) so that cash, big-tech stock and start-up equity can be compared fairly."
+    },
+    {
+      "id": "expected_value",
+      "term": "Expected value",
+      "plain": "A probability-weighted average of the scenarios",
+      "body": "We multiply each scenario's present value by its probability and add them up. It is a way to summarise the scenarios in one number. It is not a forecast: the actual outcome will almost certainly be one of the scenarios, or something else entirely, not the average."
+    },
+    {
+      "id": "paper_value",
+      "term": "Headline paper value",
+      "plain": "Your shares multiplied by the investors' price",
+      "body": "This is the number offer letters often quote. It ignores the strike price you would pay, the preference stack, future dilution, taxes and the years until you can sell. It is not what you'd receive."
+    },
+    {
+      "id": "break_even",
+      "term": "Break-even exit value",
+      "plain": "How big a sale the company needs for this offer to match another",
+      "body": "We work out how much extra cash the other offer pays over four years, in today's money, then find the company sale price at which your equity would make up the difference. If that price is many times today's valuation, the start-up offer relies on a large exit."
+    },
+    {
+      "id": "refresher",
+      "term": "Refresher grant",
+      "plain": "Extra stock granted each year at big-tech companies",
+      "body": "Big-tech companies usually give additional stock grants each year, which vest over several years. Refreshers vary a lot with performance and company. We assume a modest refresher by default and you can change it."
+    }
+  ]
+}
