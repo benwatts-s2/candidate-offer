@@ -93,6 +93,7 @@ export const CaseAccessRequestSchema = z.discriminatedUnion('action', [
       offer: OfferSchema,
       field_confidence: FieldConfidenceSchema.default({}),
       source_snippets: z.record(z.string(), z.string().max(500)).default({}),
+      company_facts: CompanyContextSchema.default({}),
     }),
   }),
   z.object({ action: z.literal('delete_version'), id: z.string().uuid() }),

@@ -1,0 +1,59 @@
+# Supabase CLI config. Only the settings this project depends on are listed;
+# everything else uses CLI defaults.
+project_id = "offer-decoder"
+
+[api]
+schemas = ["public"]
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+[auth]
+site_url = "http://localhost:5173"
+additional_redirect_urls = ["http://localhost:5173/app"]
+# Recruiters only, via magic link. Sign-ups are further restricted to
+# recruiter_allowlist by a database trigger.
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = false
+
+[storage]
+file_size_limit = "10MiB"
+
+# Candidate and company functions authenticate with their own link tokens
+# (x-case-token / x-company-token), not Supabase JWTs. sweep-uploads uses
+# x-cron-secret.
+[functions.case-access]
+verify_jwt = false
+import_map = "./functions/deno.json"
+
+[functions.company-access]
+verify_jwt = false
+import_map = "./functions/deno.json"
+
+[functions.extract-offer]
+verify_jwt = false
+import_map = "./functions/deno.json"
+
+[functions.explain-results]
+verify_jwt = false
+import_map = "./functions/deno.json"
+
+[functions.generate-negotiation]
+verify_jwt = false
+import_map = "./functions/deno.json"
+
+[functions.share-snapshot]
+verify_jwt = false
+import_map = "./functions/deno.json"
+
+[functions.delete-case]
+verify_jwt = false
+import_map = "./functions/deno.json"
+
+[functions.sweep-uploads]
+verify_jwt = false
+import_map = "./functions/deno.json"

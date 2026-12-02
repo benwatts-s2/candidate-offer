@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { CompanyContextSchema } from './company.ts';
 
 export const EquityTypeSchema = z.enum(['iso', 'nso', 'rsu', 'mix', 'unknown']);
 export type EquityType = z.infer<typeof EquityTypeSchema>;
@@ -71,5 +72,7 @@ export const OfferVersionSchema = z.object({
   offer: OfferSchema,
   field_confidence: FieldConfidenceSchema.default({}),
   source_snippets: z.record(z.string(), z.string().max(500)).default({}),
+  /** Company facts the letter itself states (source `offer_letter`). */
+  company_facts: CompanyContextSchema.default({}),
 });
 export type OfferVersion = z.infer<typeof OfferVersionSchema>;

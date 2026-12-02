@@ -1,0 +1,13 @@
+{
+  "imports": {
+    "@offer/schema": "./_shared/vendor/packages/schema/src/index.ts",
+    "@offer/engine": "./_shared/vendor/packages/engine/src/index.ts",
+    "zod": "npm:zod@3.23.8",
+    "@supabase/supabase-js": "npm:@supabase/supabase-js@2.119.1",
+    "@anthropic-ai/sdk": "npm:@anthropic-ai/sdk@1.9.0"
+  },
+  "compilerOptions": {
+    "strict": true,
+    "lib": ["deno.window", "dom"]
+  }
+}

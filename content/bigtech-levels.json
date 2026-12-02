@@ -1,0 +1,247 @@
+{
+  "as_of": "2026-12-01",
+  "review_status": "PLACEHOLDER \u2014 verify every range against current public data before launch",
+  "note": "stock_min/stock_max are the annual value of the initial grant (total grant / 4). refresher_typical null = use the default assumption.",
+  "levels": [
+    {
+      "id": "google-l4-nyc",
+      "company": "Google",
+      "level": "L4 (SWE III)",
+      "location": "New York, NY",
+      "base_min": 165000,
+      "base_max": 200000,
+      "stock_min": 45000,
+      "stock_max": 85000,
+      "vest_schedule": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "refresher_typical": null,
+      "bonus_pct": 0.15,
+      "source": "Hand-entered approximate ranges from public compensation surveys (e.g. Levels.fyi aggregates, public filings). PLACEHOLDER: verify against current public data before launch.",
+      "as_of": "2026-12-01"
+    },
+    {
+      "id": "google-l5-nyc",
+      "company": "Google",
+      "level": "L5 (Senior SWE)",
+      "location": "New York, NY",
+      "base_min": 205000,
+      "base_max": 250000,
+      "stock_min": 90000,
+      "stock_max": 160000,
+      "vest_schedule": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "refresher_typical": null,
+      "bonus_pct": 0.15,
+      "source": "Hand-entered approximate ranges from public compensation surveys (e.g. Levels.fyi aggregates, public filings). PLACEHOLDER: verify against current public data before launch.",
+      "as_of": "2026-12-01"
+    },
+    {
+      "id": "google-l6-nyc",
+      "company": "Google",
+      "level": "L6 (Staff SWE)",
+      "location": "New York, NY",
+      "base_min": 250000,
+      "base_max": 300000,
+      "stock_min": 170000,
+      "stock_max": 290000,
+      "vest_schedule": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "refresher_typical": null,
+      "bonus_pct": 0.2,
+      "source": "Hand-entered approximate ranges from public compensation surveys (e.g. Levels.fyi aggregates, public filings). PLACEHOLDER: verify against current public data before launch.",
+      "as_of": "2026-12-01"
+    },
+    {
+      "id": "meta-e4-nyc",
+      "company": "Meta",
+      "level": "E4",
+      "location": "New York, NY",
+      "base_min": 165000,
+      "base_max": 200000,
+      "stock_min": 55000,
+      "stock_max": 95000,
+      "vest_schedule": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "refresher_typical": null,
+      "bonus_pct": 0.1,
+      "source": "Hand-entered approximate ranges from public compensation surveys (e.g. Levels.fyi aggregates, public filings). PLACEHOLDER: verify against current public data before launch.",
+      "as_of": "2026-12-01"
+    },
+    {
+      "id": "meta-e5-nyc",
+      "company": "Meta",
+      "level": "E5 (Senior)",
+      "location": "New York, NY",
+      "base_min": 205000,
+      "base_max": 250000,
+      "stock_min": 110000,
+      "stock_max": 190000,
+      "vest_schedule": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "refresher_typical": null,
+      "bonus_pct": 0.15,
+      "source": "Hand-entered approximate ranges from public compensation surveys (e.g. Levels.fyi aggregates, public filings). PLACEHOLDER: verify against current public data before launch.",
+      "as_of": "2026-12-01"
+    },
+    {
+      "id": "meta-e6-nyc",
+      "company": "Meta",
+      "level": "E6 (Staff)",
+      "location": "New York, NY",
+      "base_min": 245000,
+      "base_max": 295000,
+      "stock_min": 220000,
+      "stock_max": 380000,
+      "vest_schedule": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "refresher_typical": null,
+      "bonus_pct": 0.15,
+      "source": "Hand-entered approximate ranges from public compensation surveys (e.g. Levels.fyi aggregates, public filings). PLACEHOLDER: verify against current public data before launch.",
+      "as_of": "2026-12-01"
+    },
+    {
+      "id": "amazon-l5-nyc",
+      "company": "Amazon",
+      "level": "L5 (SDE II)",
+      "location": "New York, NY",
+      "base_min": 160000,
+      "base_max": 200000,
+      "stock_min": 40000,
+      "stock_max": 90000,
+      "vest_schedule": [
+        0.05,
+        0.15,
+        0.4,
+        0.4
+      ],
+      "refresher_typical": null,
+      "bonus_pct": 0.0,
+      "source": "Hand-entered approximate ranges from public compensation surveys (e.g. Levels.fyi aggregates, public filings). PLACEHOLDER: verify against current public data before launch.",
+      "as_of": "2026-12-01"
+    },
+    {
+      "id": "amazon-l6-nyc",
+      "company": "Amazon",
+      "level": "L6 (SDE III)",
+      "location": "New York, NY",
+      "base_min": 190000,
+      "base_max": 240000,
+      "stock_min": 80000,
+      "stock_max": 170000,
+      "vest_schedule": [
+        0.05,
+        0.15,
+        0.4,
+        0.4
+      ],
+      "refresher_typical": null,
+      "bonus_pct": 0.0,
+      "source": "Hand-entered approximate ranges from public compensation surveys (e.g. Levels.fyi aggregates, public filings). PLACEHOLDER: verify against current public data before launch.",
+      "as_of": "2026-12-01"
+    },
+    {
+      "id": "amazon-l7-nyc",
+      "company": "Amazon",
+      "level": "L7 (Principal)",
+      "location": "New York, NY",
+      "base_min": 230000,
+      "base_max": 280000,
+      "stock_min": 170000,
+      "stock_max": 320000,
+      "vest_schedule": [
+        0.05,
+        0.15,
+        0.4,
+        0.4
+      ],
+      "refresher_typical": null,
+      "bonus_pct": 0.0,
+      "source": "Hand-entered approximate ranges from public compensation surveys (e.g. Levels.fyi aggregates, public filings). PLACEHOLDER: verify against current public data before launch.",
+      "as_of": "2026-12-01"
+    },
+    {
+      "id": "microsoft-62-nyc",
+      "company": "Microsoft",
+      "level": "62 (SDE II)",
+      "location": "New York, NY",
+      "base_min": 150000,
+      "base_max": 185000,
+      "stock_min": 25000,
+      "stock_max": 50000,
+      "vest_schedule": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "refresher_typical": null,
+      "bonus_pct": 0.1,
+      "source": "Hand-entered approximate ranges from public compensation surveys (e.g. Levels.fyi aggregates, public filings). PLACEHOLDER: verify against current public data before launch.",
+      "as_of": "2026-12-01"
+    },
+    {
+      "id": "microsoft-64-nyc",
+      "company": "Microsoft",
+      "level": "64 (Senior)",
+      "location": "New York, NY",
+      "base_min": 190000,
+      "base_max": 230000,
+      "stock_min": 50000,
+      "stock_max": 95000,
+      "vest_schedule": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "refresher_typical": null,
+      "bonus_pct": 0.15,
+      "source": "Hand-entered approximate ranges from public compensation surveys (e.g. Levels.fyi aggregates, public filings). PLACEHOLDER: verify against current public data before launch.",
+      "as_of": "2026-12-01"
+    },
+    {
+      "id": "microsoft-65-nyc",
+      "company": "Microsoft",
+      "level": "65 (Principal)",
+      "location": "New York, NY",
+      "base_min": 215000,
+      "base_max": 260000,
+      "stock_min": 90000,
+      "stock_max": 160000,
+      "vest_schedule": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "refresher_typical": null,
+      "bonus_pct": 0.2,
+      "source": "Hand-entered approximate ranges from public compensation surveys (e.g. Levels.fyi aggregates, public filings). PLACEHOLDER: verify against current public data before launch.",
+      "as_of": "2026-12-01"
+    }
+  ]
+}

@@ -87,8 +87,9 @@ describe('content integrity', () => {
       expect(r, t.text).toMatchObject({ ok: true });
       expect(new Set(extractKeys(t.text))).toEqual(new Set(t.requires));
     }
-    for (const [id, n] of Object.entries(templates.negotiation)) {
-      for (const s of [n.question?.text, (n.question as { why?: string } | undefined)?.why, (n as { negotiate?: { text: string } }).negotiate?.text, (n as { negotiate?: { rationale: string } }).negotiate?.rationale]) {
+    type NegT = { question?: { text: string; why: string }; negotiate?: { text: string; rationale: string } };
+    for (const [id, n] of Object.entries(templates.negotiation as Record<string, NegT>)) {
+      for (const s of [n.question?.text, n.question?.why, n.negotiate?.text, n.negotiate?.rationale]) {
         if (s) expect(validatePlaceholderText(s, {}).ok, `${id}: ${s}`).toBe(true);
       }
     }
